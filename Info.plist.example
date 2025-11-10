@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Add these keys to your existing Info.plist -->
+    
+    <!-- Google Sign-In URL Scheme Configuration -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <!-- Reversed client ID from iOS plist file -->
+                <string>com.googleusercontent.apps.593412304385-id9ipvkcmskbitnnnngjf1mtl7dgtad0</string>
+            </array>
+        </dict>
+    </array>
+    
+    <!-- Google Sign-In Client IDs -->
+    <!-- iOS Client ID -->
+    <key>GIDClientID</key>
+    <string>593412304385-id9ipvkcmskbitnnnngjf1mtl7dgtad0.apps.googleusercontent.com</string>
+    
+    <!-- Web Client ID (for backend verification) -->
+    <key>GIDServerClientID</key>
+    <string>593412304385-nro5tu0jugeb2i87gok9d4cm47alet10.apps.googleusercontent.com</string>
+    
+    <!-- Optional: Disable App Transport Security for local development -->
+    <!-- Remove this in production! -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <!-- Or use this for specific domains: -->
+        <!--
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>localhost</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+            </dict>
+        </dict>
+        -->
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Google Sign-In URL Schemes -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<!-- iOS Client ID reversed -->
+				<string>com.googleusercontent.apps.593412304385-id9ipvkcmskbitnnnngjf1mtl7dgtad0</string>
+				<!-- Web Client ID reversed (for backend) -->
+				<string>com.googleusercontent.apps.593412304385-nro5tu0jugeb2i87gok9d4cm47alet10</string>
+			</array>
+		</dict>
+	</array>
+	
+	<!-- Google Sign-In Client IDs -->
+	<key>GIDClientID</key>
+	<string>593412304385-id9ipvkcmskbitnnnngjf1mtl7dgtad0.apps.googleusercontent.com</string>
+	
+	<key>GIDServerClientID</key>
+	<string>593412304385-nro5tu0jugeb2i87gok9d4cm47alet10.apps.googleusercontent.com</string>
+	
+	<!-- App Transport Security for local development -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+</dict>
+</plist>
